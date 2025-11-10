@@ -1,31 +1,38 @@
 # Weather App
 
-This is a simple and responsive weather application built using HTML, CSS, and JavaScript.  
-It allows users to search for any city and view real-time weather information fetched from the OpenWeatherMap API.
+This project is a responsive weather application built using HTML, CSS, and JavaScript.  
+It fetches real-time weather data from the OpenWeatherMap API and displays temperature, weather conditions, and other relevant information in a clean, user-friendly interface.
 
 ---
 
 ## Features
 
-- Search for any city in the world  
+- Search for any city and get live weather updates  
 - Displays:
-  - Current temperature (with °C / °F toggle)
+  - Current temperature
   - Weather description and icon
   - Feels Like temperature
   - Humidity and Wind speed
-  - Pressure, Visibility, Sunrise and Sunset times
-- Handles invalid input or API errors gracefully
-- Shows a loading message while fetching data
-- Responsive layout for mobile, tablet, and desktop
+  - Pressure and Visibility
+  - Sunrise and Sunset times
+- Temperature unit toggle (°C / °F)
+- Loading message while fetching data
+- Error handling for invalid city names or network issues
+- Responsive design that works on all devices
 
 ---
 
 ## Technologies Used
 
 - HTML5 for structure  
-- CSS3 (Flexbox) for layout and styling  
-- JavaScript (ES6+) for logic and API handling  
-- OpenWeatherMap API for live weather data  
+- CSS3 (Flexbox and responsive design) for layout and styling  
+- JavaScript (ES6) for functionality and API integration  
+- OpenWeatherMap API for real-time weather data  
 
 ---
 
+## How to Run the App
+
+1. Clone or download this repository:
+   ```bash
+   git clone https://github.com/Chourasiyaamit/Weather-App.git
