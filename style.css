@@ -1,0 +1,240 @@
+/* ---------- Base Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", "Roboto", sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- Header ---------- */
+header {
+  text-align: center;
+  padding: 25px 10px 10px;
+  color: #fff;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ---------- Container & Search Section ---------- */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding-top: 40px;
+  gap: 20px;
+}
+
+.search-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 90%;
+  max-width: 420px;
+}
+
+.search-section input {
+  flex: 1;
+  min-width: 230px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.search-section button {
+  background-color: #0984e3;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-section button:hover {
+  background-color: #74b9ff;
+}
+
+#unitToggle {
+  background-color: #6c5ce7;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#unitToggle:hover {
+  background-color: #a29bfe;
+}
+
+/* ---------- Error Message ---------- */
+.error-message {
+  display: none;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(90deg, #ff6b6b, #ff4757);
+  box-shadow: 0 4px 10px rgba(255, 99, 99, 0.3);
+  width: 90%;
+  max-width: 400px;
+  animation: fadeSlideIn 0.4s ease;
+}
+
+/* subtle glow effect */
+.error-message::before {
+  content: "⚠️ ";
+  margin-right: 6px;
+}
+
+/* Fade and slide animation */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Weather Card ---------- */
+.weather-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 25px 25px;
+  width: 90%;
+  max-width: 400px;
+  margin-top: 30px;
+  color: #2d3436;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.6s ease;
+}
+
+.weather-card.hidden {
+  display: none;
+}
+
+.weather-info img {
+  width: 100px;
+  height: 100px;
+}
+
+.weather-info h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #0984e3;
+}
+
+.weather-info p {
+  font-size: 1.2rem;
+  text-transform: capitalize;
+  color: #636e72;
+  margin-bottom: 10px;
+}
+
+/* ---------------- Extra Weather Details ----------- */
+.extra-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 25px;
+  margin-top: 20px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #2d3436;
+}
+
+.detail-item {
+  background: rgba(240, 240, 255, 0.6);
+  border-radius: 10px;
+  padding: 8px 14px;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.detail-item:hover {
+  background: rgba(200, 220, 255, 0.9);
+  transform: translateY(-3px);
+}
+
+.extra-details span {
+  font-weight: 600;
+  color: #0984e3;
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px 10px;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #ffeaa7;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 600px) {
+  .app-title {
+    font-size: 1.6rem;
+  }
+
+  .weather-info h1 {
+    font-size: 2.5rem;
+  }
+
+  .search-section button {
+    width: 100%;
+  }
+}

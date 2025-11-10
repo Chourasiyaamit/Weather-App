@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <!-- Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <h1 class="app-title">🌦️ Weather App</h1>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container">
+
+        <!-- Search Area -->
+        <section class="search-section">
+            <input type="text" id="cityInput" placeholder="Enter city name, e.g., Mumbai" />
+            <button id="searchBtn">Get Weather</button>
+            <button id="unitToggle">°C / °F</button>
+
+            <!-- Error Message Area -->
+            <p id="errorMsg" class="error-message" aria-live="polite"></p>
+        </section>
+
+        <!-- Weather Display Card -->
+        <section class="weather-card hidden" id="weatherCard">
+            <div class="location">
+                <h2 id="cityName">London, GB</h2>
+            </div>
+
+            <div class="weather-info">
+                <img id="weatherIcon" src="" alt="Weather Icon" />
+                <h1 id="temperature">15°C</h1>
+                <p id="description">Partly Cloudy</p>
+            </div>
+
+            <div class="extra-details">
+                <p>Feels Like: <span id="feelsLike">13°C</span></p>
+                <p>Humidity: <span id="humidity">70%</span></p>
+                <p>Wind: <span id="windSpeed">15 km/h</span></p>
+                <p>Pressure: <span id="pressure">--</span></p>
+                <p>Visibility: <span id="visibility">--</span></p>
+                <p>Sunrise: <span id="sunrise">--</span></p>
+                <p>Sunset: <span id="sunset">--</span></p>
+            </div>
+
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Powered by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a> | © 2025 Weather App</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
